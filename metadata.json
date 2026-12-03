@@ -1,0 +1,8 @@
+{
+  "name": "Remix LingoKids VN",
+  "description": "Ứng dụng học Tiếng Anh và Tiếng Trung tương tác chuẩn sách giáo khoa từ Lớp 1 đến Lớp 5 dành cho học sinh tiểu học.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
